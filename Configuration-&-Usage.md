@@ -39,7 +39,8 @@ Config File
     "database": "database",
     "user": "user",
     "password": "password"
-  }
+  },
+  "debug": false
 }
 ```
 
@@ -54,3 +55,4 @@ Config File
 |sql - database|Database to use|
 |sql - user|User to use|
 |sql - password|Password to use|
+|debug|Whether to show debug messages|
